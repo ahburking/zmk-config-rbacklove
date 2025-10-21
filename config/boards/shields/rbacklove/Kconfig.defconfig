@@ -1,0 +1,6 @@
+if SHIELD_RBACKLOVE
+
+config ZMK_KEYBOARD_NAME
+    default "rbacklove"
+
+endif

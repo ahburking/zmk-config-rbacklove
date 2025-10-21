@@ -1,3 +1,4 @@
+name: rbacklove
 build:
   settings:
     board_root: .
